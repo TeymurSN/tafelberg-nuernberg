@@ -23,6 +23,24 @@
     .reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
     @media(max-width:760px){.nav-link{display:none}.hero h1{font-size:clamp(4.2rem,24vw,7rem)}.hero-copy{padding-bottom:2.5rem}.manifesto{grid-template-columns:1fr}.gallery{grid-template-columns:1fr;grid-template-rows:30rem 20rem 20rem}.shot:first-child{grid-row:auto}.experiences-head{display:block}.experiences-head p{margin-top:1.5rem}.cards{grid-template-columns:1fr}.card,.card+.card{padding:2rem 0;border-right:0;border-bottom:1px solid rgba(17,19,18,.2);min-height:0}.contact{grid-template-columns:1fr}.footer{flex-direction:column}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.shot img{transition:none}}
+    /* Größere Lesetexte und breitere Textblöcke */
+    .hero-copy { max-width: 76rem; }
+    .hero .eyebrow { font-size: clamp(.9rem, 1.3vw, 1.15rem); }
+    .hero .lead { max-width: 48rem; font-size: clamp(1.25rem, 2.2vw, 1.85rem); }
+    .hero .pill { font-size: .95rem; }
+    .manifesto p { max-width: 52rem; margin-top: 1.25rem; font-size: clamp(1.25rem, 2.2vw, 1.8rem); }
+    .experiences-head p, .card p, .contact-copy p {
+      font-size: clamp(1.15rem, 1.55vw, 1.45rem);
+      line-height: 1.55;
+    }
+    .experiences-head p { max-width: 32rem; }
+    .card p { max-width: 32rem; }
+    .contact-copy p { max-width: 40rem; }
+    .card-label, .eyebrow, .caption { font-size: .9rem; }
+    @media (max-width: 420px) {
+      .hero h1 { font-size: clamp(3.2rem, 18vw, 4.7rem); }
+      .caption { font-size: .75rem; }
+    }
   </style>
 </head>
 <body>
