@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tafelberg Nürnberg – eine neue Eventlocation für Genuss, Begegnung und besondere Abende. Coming soon.">
+  <meta name="theme-color" content="#101211">
+  <title>Tafelberg Nürnberg — Coming soon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#111312;--paper:#f3f0e9;--cream:#ddd5c5;--copper:#c77348;--line:rgba(243,240,233,.22);--pad:clamp(1.25rem,4vw,4.8rem)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:"DM Sans",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}.serif{font-family:"Italiana",serif;font-weight:400}.eyebrow{font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cream)}
+    .nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:1.15rem var(--pad);background:linear-gradient(to bottom,rgba(9,10,9,.7),transparent)}.mark{display:flex;align-items:center;gap:.8rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase}.mark-icon{width:1.9rem;aspect-ratio:1;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font-family:"Italiana"}.nav-link{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid;padding-bottom:.25rem}
+    .hero{min-height:100svh;position:relative;display:grid;align-items:end;overflow:hidden}.hero-media{position:absolute;inset:0}.hero-media img{filter:saturate(.6) contrast(1.06);transform:scale(1.02)}.hero-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,12,11,.88) 0%,rgba(11,12,11,.42) 58%,rgba(11,12,11,.18)),linear-gradient(0deg,rgba(11,12,11,.8),transparent 55%)}.hero-copy{position:relative;z-index:2;padding:8rem var(--pad) 4rem;max-width:62rem}.hero h1{font-size:clamp(4.5rem,12vw,10rem);line-height:.75;letter-spacing:-.03em;margin:.45rem 0 2rem}.hero h1 span{display:block;font-family:"DM Sans";font-size:clamp(1.1rem,2.1vw,1.9rem);line-height:1.2;letter-spacing:.18em;text-transform:uppercase;margin-top:1.5rem}.lead{max-width:40rem;font-size:clamp(1.05rem,2vw,1.35rem);color:#e4dfd4}.pill{display:inline-flex;align-items:center;gap:.7rem;margin-top:1.5rem;border:1px solid var(--line);border-radius:100px;padding:.7rem 1rem;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;background:rgba(17,19,18,.3);backdrop-filter:blur(8px)}.pulse{width:.5rem;height:.5rem;border-radius:50%;background:var(--copper);box-shadow:0 0 0 .4rem rgba(199,115,72,.16)}
+    .manifesto{padding:clamp(6rem,13vw,11rem) var(--pad);display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:clamp(2rem,8vw,9rem)}.manifesto h2{font-size:clamp(3rem,7vw,7.2rem);line-height:.94;margin:0}.manifesto p{font-size:clamp(1.15rem,2vw,1.55rem);max-width:42rem;margin:0;color:#d9d4c9}.manifesto .accent{color:var(--copper)}
+    .gallery{padding:0 var(--pad) clamp(6rem,12vw,10rem);display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:38rem 26rem;gap:1rem}.shot{position:relative;overflow:hidden;background:#272a28}.shot:first-child{grid-row:1/3}.shot img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}.shot:hover img{transform:scale(1.035)}.caption{position:absolute;inset:auto 1rem 1rem;display:flex;justify-content:space-between;align-items:end;gap:1rem;padding:1rem;border-top:1px solid var(--line);background:linear-gradient(0deg,rgba(12,13,12,.72),transparent);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}.caption span:last-child{color:var(--cream);text-align:right}
+    .experiences{background:var(--paper);color:var(--ink);padding:clamp(6rem,12vw,10rem) var(--pad)}.experiences-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:4rem}.experiences h2{font-size:clamp(3.2rem,7vw,7rem);line-height:.9;margin:0}.experiences-head p{max-width:25rem;margin:0;color:#4c4e4b}.cards{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(17,19,18,.25)}.card{padding:2rem 2rem 3rem 0;border-right:1px solid rgba(17,19,18,.2);min-height:17rem}.card+.card{padding-left:2rem}.card:last-child{border-right:0}.card-label{color:#985033;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase}.card h3{font:400 clamp(2rem,3vw,3rem)/1.05 "Italiana";margin:2.5rem 0 1rem}.card p{color:#555852;max-width:25rem}
+    .quote{padding:clamp(7rem,15vw,13rem) var(--pad);text-align:center;position:relative;overflow:hidden}.quote:before{content:"T";position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-52%);font:400 44rem/1 "Italiana";color:rgba(243,240,233,.025);pointer-events:none}.quote blockquote{position:relative;margin:0 auto;max-width:70rem;font:400 clamp(2.5rem,6vw,6.2rem)/1.04 "Italiana"}.quote blockquote em{font-style:normal;color:var(--copper)}
+    .contact{border-top:1px solid var(--line);padding:4rem var(--pad) 2rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem}.contact h2{font-size:clamp(3.5rem,8vw,8rem);line-height:.8;margin:0}.contact-copy{align-self:end}.contact-copy p{font-size:1.15rem;max-width:32rem;color:#d7d1c5}.soon{display:inline-block;margin-top:1.4rem;padding:.9rem 1.2rem;border:1px solid var(--cream);font-size:.8rem;letter-spacing:.15em;text-transform:uppercase}.footer{display:flex;justify-content:space-between;gap:1rem;padding:2rem var(--pad);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#9e9b94}
+    .reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:760px){.nav-link{display:none}.hero h1{font-size:clamp(4.2rem,24vw,7rem)}.hero-copy{padding-bottom:2.5rem}.manifesto{grid-template-columns:1fr}.gallery{grid-template-columns:1fr;grid-template-rows:30rem 20rem 20rem}.shot:first-child{grid-row:auto}.experiences-head{display:block}.experiences-head p{margin-top:1.5rem}.cards{grid-template-columns:1fr}.card,.card+.card{padding:2rem 0;border-right:0;border-bottom:1px solid rgba(17,19,18,.2);min-height:0}.contact{grid-template-columns:1fr}.footer{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.shot img{transition:none}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="mark" href="#top" aria-label="Tafelberg Startseite"><span class="mark-icon">T</span><span>Tafelberg</span></a>
+    <a class="nav-link" href="#kontakt">Nürnberg · Coming soon</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media"><img src="assets/fassade.webp" alt="Historische Fassade des Tafelberg"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow">Eine neue Eventlocation in Nürnberg</div>
+        <h1 class="serif">Tafelberg<span>Genuss · Events · Begegnung</span></h1>
+        <p class="lead">Historische Räume. Neue Ideen. Ein Ort für Abende, die bleiben – vom privaten Dinner bis zum besonderen Event.</p>
+        <div class="pill"><span class="pulse"></span>Wir öffnen bald</div>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <div class="eyebrow reveal">Das neue Tafelberg</div>
+      <div class="reveal">
+        <h2 class="serif">Nicht einfach ausgehen. <span class="accent">Etwas erleben.</span></h2>
+        <p>Der Tafelberg wird zu einem urbanen Treffpunkt für Genuss, Kultur und besondere Anlässe. Charaktervolle Räume treffen auf eine leichte, kreative Küche und Gastgeberkultur mit Persönlichkeit.</p>
+      </div>
+    </section>
+
+    <section class="gallery" aria-label="Einblicke in die Location">
+      <figure class="shot reveal"><img src="assets/interior.webp" alt="Heller Gastraum mit historischen Wandpaneelen"><figcaption class="caption"><span>Der Gastraum</span><span>hell · historisch · wandelbar</span></figcaption></figure>
+      <figure class="shot reveal"><img src="assets/fassade.webp" alt="Historische Tafelberg-Fassade in Nürnberg"><figcaption class="caption"><span>Die Adresse</span><span>mitten in Nürnberg</span></figcaption></figure>
+      <figure class="shot reveal"><img src="assets/salon.webp" alt="Separater Raum mit Backsteinwand und großer Tafel"><figcaption class="caption"><span>Der Salon</span><span>privat · kreativ · besonders</span></figcaption></figure>
+    </section>
+
+    <section class="experiences">
+      <div class="experiences-head reveal"><h2 class="serif">Raum für<br>besondere Ideen.</h2><p>Ein flexibles Konzept für Menschen, die lieber individuell als gewöhnlich feiern, essen und zusammenkommen.</p></div>
+      <div class="cards">
+        <article class="card reveal"><span class="card-label">Feiern</span><h3>Private Events</h3><p>Geburtstage, Hochzeiten und besondere Abende in einem persönlichen, stilvollen Rahmen.</p></article>
+        <article class="card reveal"><span class="card-label">Genießen</span><h3>Food & Drinks</h3><p>Kreative Kleinigkeiten, Flying Buffet, besondere Menüs und gute Drinks – leicht, überraschend und nahbar.</p></article>
+        <article class="card reveal"><span class="card-label">Begegnen</span><h3>Business & Kultur</h3><p>Workshops, Lesungen, kleine Konzerte und Firmenformate mit Atmosphäre statt Konferenzraumgefühl.</p></article>
+      </div>
+    </section>
+
+    <section class="quote reveal"><blockquote>Ein Tisch. Viele Menschen.<br><em>Unvergessliche Momente.</em></blockquote></section>
+
+    <section class="contact" id="kontakt">
+      <h2 class="serif reveal">Stay<br>tuned.</h2>
+      <div class="contact-copy reveal"><div class="eyebrow">Tafelberg Nürnberg</div><p>Konzept, Eröffnung und erste Veranstaltungen sind in Vorbereitung. Weitere Einblicke und Kontaktmöglichkeiten folgen in Kürze.</p><span class="soon">Coming soon</span></div>
+    </section>
+  </main>
+  <footer class="footer"><span>© <span id="year"></span> Tafelberg Nürnberg</span><span>Genuss & Begegnung</span></footer>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver((entries)=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
